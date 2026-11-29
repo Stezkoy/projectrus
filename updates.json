@@ -2,13 +2,13 @@
   "schema": 1,
   "releases": [
     {
-      "version": "3.11.3",
-      "apk": "https://github.com/Stezkoy/projectrus/releases/download/3.11.3/cocon-311.3-rus.apk",
-      "size": 218811243,
-      "sha256": "97df8d67fc69424a9064405b56168be5b525c7df2de97c0807fc0a139dc02db3",
+      "version": "3.12.1",
+      "apk": "https://github.com/Stezkoy/projectrus/releases/download/3.12.1/cocon-312.1-rus.apk",
+      "size": 219619762,
+      "sha256": "b4592e89d18cd9d25e9086cec7cb124d6709f145c9d17861d058ff3c2e0dda96",
       "minSdk": 24,
       "rollout": 100,
-      "description": "Cocoon 3.11.3 — русская локализация, шрифт Roboto"
+      "description": "Cocoon 3.12.1 — русская локализация, русский язык, шрифт Nunito (оригинал)"
     }
   ]
 }
