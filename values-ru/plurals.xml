@@ -1,5 +1,41 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <plurals name="amber_browse_collection_games">
+        <item quantity="one">%1$d игра</item>
+        <item quantity="few">%1$d игры</item>
+        <item quantity="many">%1$d игр</item>
+        <item quantity="other">%1$d игры</item>
+    </plurals>
+    <plurals name="clear_media_game_count">
+        <item quantity="one">%d игра</item>
+        <item quantity="few">%d игры</item>
+        <item quantity="many">%d игр</item>
+        <item quantity="other">%d игры</item>
+    </plurals>
+    <plurals name="clear_media_result_deleted">
+        <item quantity="one">Удалён %d файл.</item>
+        <item quantity="few">Удалено %d файла.</item>
+        <item quantity="many">Удалено %d файлов.</item>
+        <item quantity="other">Удалено %d файла.</item>
+    </plurals>
+    <plurals name="clear_media_result_games">
+        <item quantity="one">Очищена %d игра.</item>
+        <item quantity="few">Очищено %d игры.</item>
+        <item quantity="many">Очищено %d игр.</item>
+        <item quantity="other">Очищено %d игры.</item>
+    </plurals>
+    <plurals name="clear_media_result_kept">
+        <item quantity="one">Оставлен %d файл, который ещё используется.</item>
+        <item quantity="few">Оставлено %d файла, которые ещё используются.</item>
+        <item quantity="many">Оставлено %d файлов, которые ещё используются.</item>
+        <item quantity="other">Оставлено %d файла, которые ещё используются.</item>
+    </plurals>
+    <plurals name="clear_media_result_pending">
+        <item quantity="one">%d файл пока не удалось удалить. Cocoon повторит попытку при следующем запуске.</item>
+        <item quantity="few">%d файла пока не удалось удалить. Cocoon повторит попытку при следующем запуске.</item>
+        <item quantity="many">%d файлов пока не удалось удалить. Cocoon повторит попытку при следующем запуске.</item>
+        <item quantity="other">%d файла пока не удалось удалить. Cocoon повторит попытку при следующем запуске.</item>
+    </plurals>
     <plurals name="exo_controls_fastforward_by_amount_description">
         <item quantity="one">Перемотать на %d секунду вперёд</item>
         <item quantity="few">Перемотать на %d секунды вперёд</item>
@@ -24,6 +60,12 @@
         <item quantity="many">%1$d %2$s виджетов</item>
         <item quantity="other">%1$d %2$s виджеты</item>
     </plurals>
+    <plurals name="home_presets_items_missing">
+        <item quantity="one">%1$d элемент больше не в вашей библиотеке</item>
+        <item quantity="few">%1$d элемента больше не в вашей библиотеке</item>
+        <item quantity="many">%1$d элементов больше не в вашей библиотеке</item>
+        <item quantity="other">%1$d элемента больше не в вашей библиотеке</item>
+    </plurals>
     <plurals name="jingle_repos_dialog_clear_body">
         <item quantity="one">Это удалит джингл у %d игры и сотрёт управляемый Cocoon аудиофайл.</item>
         <item quantity="few">Это удалит джинглы у %d игр и сотрёт управляемые Cocoon аудиофайлы.</item>
@@ -35,6 +77,12 @@
         <item quantity="few">%d платформы</item>
         <item quantity="many">%d платформ</item>
         <item quantity="other">%d платформ</item>
+    </plurals>
+    <plurals name="jingle_repos_toast_cleared">
+        <item quantity="one">Джингл очищен у %d игры</item>
+        <item quantity="few">Джинглы очищены у %d игр</item>
+        <item quantity="many">Джинглы очищены у %d игр</item>
+        <item quantity="other">Джинглы очищены у %d игр</item>
     </plurals>
     <plurals name="library_discovery_aggregate_games_title">
         <item quantity="one">Найдена %1$d новая игра</item>
@@ -115,10 +163,3 @@
         <item quantity="other">%d игр</item>
     </plurals>
 </resources>
-
-    <plurals name="jingle_repos_toast_cleared">
-        <item quantity="one">Убраны джинглы у %d игры</item>
-        <item quantity="few">Убраны джинглы у %d игр</item>
-        <item quantity="many">Убраны джинглы у %d игр</item>
-        <item quantity="other">Убраны джинглы у %d игр</item>
-    </plurals>
