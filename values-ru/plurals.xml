@@ -162,4 +162,10 @@
         <item quantity="many">%d игр</item>
         <item quantity="other">%d игр</item>
     </plurals>
+    <plurals name="amber_game_discs">
+        <item quantity="one">%1$d диск</item>
+        <item quantity="few">%1$d диска</item>
+        <item quantity="many">%1$d дисков</item>
+        <item quantity="other">%1$d диска</item>
+    </plurals>
 </resources>
